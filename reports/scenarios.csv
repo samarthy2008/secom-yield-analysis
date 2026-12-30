@@ -1,0 +1,4 @@
+scenario,unit_pass_rate,chance_of_target
+Baseline,0.9161,0.367
+10% fewer failures,0.9245,0.429
+25% fewer failures,0.9371,0.532
